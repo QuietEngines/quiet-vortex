@@ -1,0 +1,5 @@
+{
+  "name": "quiet-engines",
+  "owner": { "name": "Quiet Engines" },
+  "plugins": [{ "name": "quiet-vortex", "source": "./" }]
+}
