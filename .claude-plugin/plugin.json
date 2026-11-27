@@ -1,7 +1,10 @@
 {
   "name": "quiet-vortex",
   "version": "0.1.0",
-  "description": "The Quiet Engines vortex: an animated ASCII eye behind the conversation, in void or bone.",
+  "description": "The Quiet Engines vortex: an animated ASCII eye behind the conversation, in light and dark mode.",
+  "author": { "name": "Quiet Engines" },
+  "license": "MIT",
+  "repository": "https://github.com/QuietEngines/quiet-vortex",
   "userConfig": {
     "size": {
       "type": "number",

@@ -1,5 +1,6 @@
 {
   "name": "quiet-engines",
   "owner": { "name": "Quiet Engines" },
+  "description": "Quiet Engines mods for Claude Code.",
   "plugins": [{ "name": "quiet-vortex", "source": "./" }]
 }
